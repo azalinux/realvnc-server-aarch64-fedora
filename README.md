@@ -1,3 +1,5 @@
+![Archived](https://img.shields.io/badge/status-archived-red?style=for-the-badge)
+
 # realvnc-server-aarch64-fedora
 
 RealVNC Server Version:    7.12.0
